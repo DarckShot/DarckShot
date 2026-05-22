@@ -16,7 +16,7 @@
 
 ## О себе
 
-> **Frontend-разработчик** (React / Next.js / React Native / TypeScript) с **2+ годами** коммерческого опыта в **BI и EdTech**.
+> **Frontend-разработчик** (React / Angular / Next.js / React Native / TypeScript) с **2+ годами** коммерческого опыта в **BI и EdTech**.
 
 > Разрабатываю **SPA, SSR** и **mobile-приложения** с упором на масштабируемую архитектуру, производительность и предсказуемость интерфейсов.
 
@@ -35,6 +35,11 @@
 ---
 
 ## 💼 Опыт работы
+
+### Selectel | Frontend Angular Developer
+
+- Адаптировал UI-кит под pixel-perfect макеты, обеспечив корректное отображение на всех разрешениях от 320px до 4K.
+- Разработал кастомные компоненты-обёртки над UI-китом
 
 ### Shunli | Frontend Developer
 
