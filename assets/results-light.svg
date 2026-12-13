@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="478" viewBox="0 0 900 478" role="img" aria-labelledby="title desc">
+<title id="title">Ключевые результаты</title>
+<desc id="desc">Девять инженерных достижений Сергея Краснопольского</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="6" y="6" width="288" height="148" rx="17" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="25" y="25" width="14" height="3" rx="1.5" fill="#0969da"/>
+<text x="46" y="31" font-size="11" font-weight="700" letter-spacing="0.65" fill="#59636e">Т-БАНК</text>
+<text x="25" y="79" font-size="35" font-weight="700" fill="#0969da">&lt; 1 сек</text>
+<text x="25" y="111" font-size="15" fill="#1f2328">Отображение списка</text>
+<text x="25" y="130" font-size="15" fill="#1f2328">из ~1 000 заданий</text>
+<rect x="306" y="6" width="288" height="148" rx="17" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="325" y="25" width="14" height="3" rx="1.5" fill="#0969da"/>
+<text x="346" y="31" font-size="11" font-weight="700" letter-spacing="0.65" fill="#59636e">ФОРСАЙТ</text>
+<text x="325" y="79" font-size="30" font-weight="700" fill="#0969da">12 000 × 12 000</text>
+<text x="325" y="111" font-size="15" fill="#1f2328">Размер BI-таблиц</text>
+<text x="325" y="130" font-size="15" fill="#1f2328">в ячейках</text>
+<rect x="606" y="6" width="288" height="148" rx="17" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="625" y="25" width="14" height="3" rx="1.5" fill="#0969da"/>
+<text x="646" y="31" font-size="11" font-weight="700" letter-spacing="0.65" fill="#59636e">SELECTEL</text>
+<text x="625" y="79" font-size="35" font-weight="700" fill="#0969da">~85%</text>
+<text x="625" y="111" font-size="15" fill="#1f2328">Охват аналитики ошибок</text>
+<text x="625" y="130" font-size="15" fill="#1f2328">и уведомлений DBaaS</text>
+<rect x="6" y="165" width="288" height="148" rx="17" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="25" y="184" width="14" height="3" rx="1.5" fill="#0969da"/>
+<text x="46" y="190" font-size="11" font-weight="700" letter-spacing="0.65" fill="#59636e">VR-IT</text>
+<text x="25" y="238" font-size="35" font-weight="700" fill="#0969da">24</text>
+<text x="25" y="270" font-size="15" fill="#1f2328">Переиспользуемых</text>
+<text x="25" y="289" font-size="15" fill="#1f2328">компонента UI-kit</text>
+<rect x="306" y="165" width="288" height="148" rx="17" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="325" y="184" width="14" height="3" rx="1.5" fill="#0969da"/>
+<text x="346" y="190" font-size="11" font-weight="700" letter-spacing="0.65" fill="#59636e">SELECTEL / ФОРСАЙТ</text>
+<text x="325" y="238" font-size="35" font-weight="700" fill="#0969da">40+ / 50+</text>
+<text x="325" y="270" font-size="15" fill="#1f2328">Unit-тестов и новых</text>
+<text x="325" y="289" font-size="15" fill="#1f2328">тестовых сценариев</text>
+<rect x="606" y="165" width="288" height="148" rx="17" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="625" y="184" width="14" height="3" rx="1.5" fill="#0969da"/>
+<text x="646" y="190" font-size="11" font-weight="700" letter-spacing="0.65" fill="#59636e">Т-БАНК</text>
+<text x="625" y="238" font-size="35" font-weight="700" fill="#0969da">6</text>
+<text x="625" y="270" font-size="15" fill="#1f2328">Категорий API: устранены</text>
+<text x="625" y="289" font-size="15" fill="#1f2328">SQL-инъекции</text>
+<rect x="6" y="324" width="288" height="148" rx="17" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="25" y="343" width="14" height="3" rx="1.5" fill="#0969da"/>
+<text x="46" y="349" font-size="11" font-weight="700" letter-spacing="0.65" fill="#59636e">TRIAD OF THE MIND</text>
+<text x="25" y="397" font-size="35" font-weight="700" fill="#0969da">500</text>
+<text x="25" y="429" font-size="15" fill="#1f2328">Одновременных</text>
+<text x="25" y="448" font-size="15" fill="#1f2328">диалогов с AI-тьютором</text>
+<rect x="306" y="324" width="288" height="148" rx="17" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="325" y="343" width="14" height="3" rx="1.5" fill="#0969da"/>
+<text x="346" y="349" font-size="11" font-weight="700" letter-spacing="0.65" fill="#59636e">TRIAD OF THE MIND</text>
+<text x="325" y="397" font-size="35" font-weight="700" fill="#0969da">3 школы</text>
+<text x="325" y="429" font-size="15" fill="#1f2328">Коммерческая</text>
+<text x="325" y="448" font-size="15" fill="#1f2328">эксплуатация платформы</text>
+<rect x="606" y="324" width="288" height="148" rx="17" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="625" y="343" width="14" height="3" rx="1.5" fill="#0969da"/>
+<text x="646" y="349" font-size="11" font-weight="700" letter-spacing="0.65" fill="#59636e">VR-IT</text>
+<text x="625" y="397" font-size="35" font-weight="700" fill="#0969da">2 Junior</text>
+<text x="625" y="429" font-size="15" fill="#1f2328">Разработчика приняты</text>
+<text x="625" y="448" font-size="15" fill="#1f2328">в штат после менторства</text>
+</g></svg>
